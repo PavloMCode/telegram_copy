@@ -1,7 +1,6 @@
 package com.telegramCopy.telegram_backend.User;
 
 import jakarta.persistence.*;
-import org.springframework.data.annotation.Id;
 
 import java.time.Instant;
 import java.time.LocalDate;
@@ -12,20 +11,22 @@ public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "user_id")
     private Long userID;
 
-    @Column(name = "fullName")
+    @Column(name = "full_name")
     private String fullName;
 
-    private String nickName;
+    @Column(name = "nickname")
+    private String nickname;
 
     @Column(name = "birthday")
     private LocalDate birthday;
 
-    @Column(name = "phoneNumber")
+    @Column(name = "phone_number")
     private String phoneNumber;
 
-    @Column(name = "passwordHash")
+    @Column(name = "password_hash")
     private String passwordHash;
 
     private String email;
