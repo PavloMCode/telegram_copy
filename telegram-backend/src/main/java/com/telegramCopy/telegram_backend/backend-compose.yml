@@ -1,0 +1,16 @@
+# Запуск PostgreSQL однією командою: docker compose up -d
+services:
+  postgres:
+    image: postgres:16
+    container_name: telegram-postgres
+    environment:
+      POSTGRES_DB: telegram
+      POSTGRES_USER: telegram
+      POSTGRES_PASSWORD: telegram
+    ports:
+      - "5432:5432"
+    volumes:
+      - telegram-pgdata:/var/lib/postgresql/data
+
+volumes:
+  telegram-pgdata:
