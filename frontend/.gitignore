@@ -1,0 +1,8 @@
+/build/
+/coverage/
+/local_storage/
+/local_groups/
+/local_media/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
